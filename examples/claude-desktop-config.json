@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "dareguard": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@dareguard/mcp-server"
+            ],
+            "env": {
+                "DAREGUARD_API_KEY": "YOUR_API_KEY_HERE"
+            }
+        }
+    }
+}
