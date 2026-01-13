@@ -33,7 +33,7 @@ This MCP server allows **Claude, GPT, and other MCP-compatible agents** to use D
 
 ### 1. Get Your API Key
 
-Sign up at [**app.dareguard.ai**](https://app.dareguard.ai) → **Settings** → **API Keys**
+Sign up at [**app.dareguardai.com**](https://app.dareguardai.com) → **Settings** → **API Keys**
 
 ### 2. Install
 
@@ -146,7 +146,7 @@ The MCP server also exposes these resources:
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
 | `DAREGUARD_API_KEY` | ✅ | - | Your DareGuardAI API key |
-| `DAREGUARD_ENDPOINT` | | `https://api.dareguard.ai` | Custom API endpoint |
+| `DAREGUARD_ENDPOINT` | | `https://api.dareguardai.com` | Custom API endpoint |
 
 ---
 
@@ -177,7 +177,7 @@ For **on-premises** or **private cloud** deployments, DareGuardAI can run entire
 }
 ```
 
-Contact: [enterprise@dareguard.ai](mailto:enterprise@dareguard.ai)
+Contact: [enterprise@dareguardai.com](mailto:enterprise@dareguardai.com)
 
 ---
 
@@ -206,10 +206,10 @@ Contact: [enterprise@dareguard.ai](mailto:enterprise@dareguard.ai)
 
 ## Support
 
-- 📖 **Docs:** [docs.dareguard.ai](https://docs.dareguard.ai)
+- 📖 **Docs:** [docs.dareguardai.com](https://docs.dareguardai.com)
 - 🐛 **Issues:** [GitHub Issues](https://github.com/dreynow/dareguardai-mcp-server/issues)
 - 💬 **Discord:** [Join our community](https://discord.gg/dareguard)
-- 📧 **Email:** [support@dareguard.ai](mailto:support@dareguard.ai)
+- 📧 **Email:** [support@dareguardai.com](mailto:support@dareguardai.com)
 
 ---
 
@@ -229,6 +229,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 **Built with ❤️ by the DareGuardAI Team**
 
-[Website](https://dareguard.ai) • [Twitter](https://twitter.com/dareguardai) • [LinkedIn](https://linkedin.com/company/dareguardai)
+[Website](https://dareguardai.com) • [Twitter](https://twitter.com/dareguardai) • [LinkedIn](https://linkedin.com/company/dareguardai)
 
 </div>
